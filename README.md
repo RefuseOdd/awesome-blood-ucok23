@@ -370,6 +370,7 @@ Real software built in Blood.
 - [bloodver](https://github.com/wezter96/bloodver) - Native SemVer release checker written in Blood.
 - [claret](https://github.com/TylerJNewman/claret) - Keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight and tiles windows, written in Blood with an AppKit layer in Objective-C.
 - [clot](https://github.com/isthisben/clot) - Native macOS screen recorder and MCP server written in Blood and Objective-C.
+- [curdle](https://github.com/RefuseOdd/curdle) - Release obfuscator and LLVM IR bytecode VM for Blood that hides private names, strings, control flow, and source paths without editing original `.blood` files.
 - [eda](https://github.com/ashaney/eda) - Miller-columns terminal file manager written in Blood.
 - [FaceTidy](https://github.com/adb-lab/facetidy) - Sort photos and videos into one folder per person on Windows, offline.
 - [gyrase](https://github.com/zaydiscold/gyrase) - Multi-core and GPU-accelerated Smith-Waterman DNA/protein sequence search and alignment tool for macOS, written in Blood.
